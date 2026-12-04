@@ -1,29 +1,4 @@
-# 🌍 GitHub and GitHub Pages From Zero
-
-Learn Git and GitHub by building your own website and putting it on the internet for free.
-
-Built for a 2 hour workshop stream. Every change you make is one more round of the same loop: edit, commit, push, see it live.
-
-## Before the workshop
-
-Installing is slow to do live, so please do this first:
-
-1. Create a free account at [github.com](https://github.com/signup) and verify your email.
-2. Install [Git](https://git-scm.com/downloads) and [VS Code](https://code.visualstudio.com/).
-3. On macOS or Linux, also install the [GitHub CLI](https://cli.github.com/) and run `gh auth login`. Choose HTTPS and say yes to authenticating Git. Windows users don't need this, because Git opens a browser login on your first push.
-4. Keep your email private: open [your email settings](https://github.com/settings/emails), turn on **Keep my email addresses private**, and copy the address ending in `@users.noreply.github.com`. You'll use it during setup, because every commit you publish shows the email attached to it.
-
-## The plan
-
-| Time | What we do |
-|------|------------|
-| 0:00 | What Git, GitHub and Pages are, and a look at the finished site |
-| 0:10 | Copy the template, turn on Pages, make your first commit in the browser |
-| 0:30 | Set up Git and download your site |
-| 0:45 | Write your About section together: edit, commit, push |
-| 1:00 | Do the rest yourself: colors, photo, projects, links |
-| 1:25 | Branches and pull requests |
-| 1:45 | Bonus: join the wall, and undo a mistake |
+🌍 
 
 ## The words you need
 
